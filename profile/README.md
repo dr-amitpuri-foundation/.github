@@ -42,7 +42,5 @@ I’m passionate about enabling teams to leverage emerging technologies and driv
 [![Linkedin Badge](https://img.shields.io/badge/-LinkedIn-0e76a8?style=flat-square&logo=Linkedin&logoColor=white)](https://go.amitpuri.com/linkedin)
 [![Credly](https://img.shields.io/static/v1?style=flat-squaree&message=Credly&color=FF6B00&logo=Credly&logoColor=FFFFFF&label=)](https://go.amitpuri.com/badges)
 
-# 📊
-<img src="https://ghstats.dev/api/card?username=amitpuri&theme=radical" alt="GitHub Stats Card" />
 
 ---
